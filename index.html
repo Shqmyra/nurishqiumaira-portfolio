@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nurishqi Umaira | Personal Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+<header>
+
+<nav class="navbar">
+
+    <h2 class="logo">IQI.</h2>
+
+    <div class="header-clock">
+        <span id="header-day">Loading...</span>
+        <span class="clock-divider">|</span>
+        <span id="header-date">Loading...</span>
+        <span class="clock-divider">|</span>
+        <span id="header-time">00:00:00</span>
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="#home">HOME</a></li>
+        <li><a href="biodata.html">BIODATA</a></li>
+        <li><a href="experience.html">EXPERIENCE</a></li>
+        <li><a href="education.html">EDUCATION</a></li>
+        <li><a href="family.html">FAMILY</a></li>
+        <li><a href="gallery.html">GALLERY</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+    </ul>
+
+</nav>
+
+</header>
+   
+    <!-- HOMEPAGE -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <p class="welcome">
+                WELCOME TO MY PERSONAL PORTFOLIO
+            </p>
+
+            <h1>Nurishqi Umaira</h1>
+
+            <h3>
+                DIPLOMA IN INFORMATION MANAGEMENT
+            </h3>
+
+            <p>
+                Welcome to my personal website.
+                Discover my background, education,
+                skills and experiences.
+            </p>
+
+            <a href="#about" class="btn">
+                DISCOVER MORE
+            </a>
+
+        </div>
+
+    </section>
+
+  <!-- ABOUT ME SECTION -->
+
+<section id="about" class="about">
+
+    <div class="about-container">
+
+        <!-- LEFT CONTENT -->
+        <div class="about-text">
+
+            <p class="about-label">
+                THE PERSON BEHIND THE PORTFOLIO
+            </p>
+
+            <h2>
+                Hi, I'm<br>
+                Nurishqi Umaira.
+            </h2>
+
+            <h3>
+                Information Management Student
+            </h3>
+
+            <p class="about-description">
+                I am a Diploma in Information Management
+                student who enjoys learning new things,
+                exploring creativity and developing new skills.  I believe that every experience is an
+                opportunity to gain knowledge, improve myself
+                and grow into a better person.
+            </p>
+
+            <a href="#education" class="about-btn">
+                GET TO KNOW ME
+            </a>
+
+        </div>
+
+        <!-- RIGHT IMAGE -->
+        <div class="about-image">
+
+            <div class="image-frame">
+                <img src="image/about.jpg"
+                     alt="Nurishqi Umaira">
+            </div>
+
+            <div class="image-caption">
+                <p>NURISHQI UMAIRA</p>
+                <span>MY PERSONAL PORTFOLIO</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+    <!-- FOOTER -->
+    <footer>
+
+        <p>© 2026 Nurishqi Umaira. All Rights Reserved.</p>
+
+    </footer>
+<script>
+
+function updateHeaderClock() {
+
+    const now = new Date();
+
+    const day = now.toLocaleDateString("en-MY", {
+        weekday: "long"
+    });
+
+    const date = now.toLocaleDateString("en-MY", {
+        day: "2-digit",
+        month: "short",
+        year: "numeric"
+    });
+
+    const time = now.toLocaleTimeString("en-MY", {
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit",
+        hour12: true
+    });
+
+    document.getElementById("header-day").textContent = day.toUpperCase();
+
+    document.getElementById("header-date").textContent = date;
+
+    document.getElementById("header-time").textContent = time;
+
+}
+
+updateHeaderClock();
+
+setInterval(updateHeaderClock, 1000);
+
+</script>
+</body>
+</html>

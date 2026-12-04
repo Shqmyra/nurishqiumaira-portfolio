@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Biodata | Nurishqi Umaira</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="biodata-page">
+
+    <!-- HEADER -->
+    <nav class="navbar">
+
+        <h2 class="logo">IQI.</h2>
+
+        <div class="header-clock">
+            <span id="header-day">DAY</span>
+            <span>|</span>
+            <span id="header-date">DATE</span>
+            <span>|</span>
+            <span id="header-time">TIME</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="biodata.html">BIODATA</a></li>
+            <li><a href="experience.html">EXPERIENCE</a></li>
+            <li><a href="education.html">EDUCATION</a></li>
+            <li><a href="family.html">FAMILY</a></li>
+            <li><a href="gallery.html">GALLERY</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+
+    </nav>
+
+
+    <!-- BIODATA MAIN SECTION -->
+    <main class="biodata-page-content">
+
+        <div class="biodata-title">
+            <p>GET TO KNOW ME</p>
+            <h1>My Biodata</h1>
+            <span>A little information about myself.</span>
+        </div>
+
+
+        <!-- PROFILE AND INFORMATION -->
+        <div class="biodata-layout">
+
+            <!-- PROFILE IMAGE -->
+            <div class="biodata-profile">
+
+                <img src="image/profile.jpg"
+                     alt="Nurishqi Umaira">
+
+                <h2>Nurishqi Umaira</h2>
+
+                <p>Information Management Student</p>
+
+            </div>
+
+
+            <!-- INFORMATION TABLE -->
+            <div class="biodata-table">
+
+                <div class="biodata-row">
+
+                    <div class="biodata-item">
+                        <span>Full Name</span>
+                        <p>Nurishqi Umaira Binti Mohd Anuar</p>
+                    </div>
+
+                    <div class="biodata-item">
+                        <span>Nickname</span>
+                        <p>Iqi or Maira</p>
+                    </div>
+
+                </div>
+
+
+                <div class="biodata-row">
+
+                    <div class="biodata-item">
+                        <span>Age</span>
+                        <p>21 y/o</p>
+                    </div>
+
+                    <div class="biodata-item">
+                        <span>Religion</span>
+                        <p>Islam</p>
+                    </div>
+
+                </div>
+
+
+                <div class="biodata-row">
+
+                    <div class="biodata-item">
+                        <span>Citizenship</span>
+                        <p>Malaysian</p>
+                    </div>
+
+                    <div class="biodata-item">
+                        <span>Gender</span>
+                        <p>Your Gender</p>
+                    </div>
+
+                </div>
+
+
+                <div class="biodata-row">
+
+                    <div class="biodata-item">
+                        <span>Marital Status</span>
+                        <p>Your Marital Status</p>
+                    </div>
+
+                    <div class="biodata-item">
+                        <span>Born In</span>
+                        <p>Your Birthplace</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- MY HOBBY SECTION -->
+        <section class="hobby-section">
+
+            <div class="hobby-heading">
+                <h2>My Hobby</h2>
+                <p>A few things I enjoy doing.</p>
+            </div>
+
+
+            <div class="hobby-grid">
+
+                <div class="hobby-card">
+                    <img src="image/cafe.jpg"
+                         alt="Cafe Hunting">
+
+                    <h3>Cafe Hunting</h3>
+                </div>
+
+
+                <div class="hobby-card">
+                    <img src="image/travel.jpg"
+                         alt="Travelling">
+
+                    <h3>Travelling</h3>
+                </div>
+
+
+                <div class="hobby-card">
+                    <img src="image/sportscar.jpg"
+                         alt="Sports Car Events">
+
+                    <h3>Sports Car Events</h3>
+                </div>
+
+
+                <div class="hobby-card">
+                    <img src="image/makeup.jpg"
+                         alt="Makeup">
+
+                    <h3>Makeup</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MUSIC SECTION -->
+        <section class="music-section">
+
+            <div class="music-heading">
+                <p>MY MUSIC CORNER</p>
+                <h2>Music I Love</h2>
+                <span>A little music for my everyday mood.</span>
+            </div>
+
+
+            <div class="music-container">
+
+                <h3>My Favourite Playlist</h3>
+
+                <p>Enjoy listening to my favourite songs.</p>
+
+                <iframe
+                    src="https://open.spotify.com/embed/track/5ZDKPFRZC6QlJpf8bCIXTs?utm_source=generator&si=9594d740a8fd42e5%22"
+                    width="100%"
+                    height="352"
+                    frameborder="0"
+                    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                    loading="lazy">
+                </iframe>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="biodata-footer">
+        <p>© 2026 Nurishqi Umaira. All Rights Reserved.</p>
+    </footer>
+
+
+    <!-- HEADER CLOCK -->
+    <script>
+        function updateClock() {
+
+            const now = new Date();
+
+            document.getElementById("header-day").textContent =
+                now.toLocaleDateString("en-MY", {
+                    weekday: "long"
+                }).toUpperCase();
+
+            document.getElementById("header-date").textContent =
+                now.toLocaleDateString("en-MY", {
+                    day: "2-digit",
+                    month: "short",
+                    year: "numeric"
+                });
+
+            document.getElementById("header-time").textContent =
+                now.toLocaleTimeString("en-MY");
+
+        }
+
+        updateClock();
+        setInterval(updateClock, 1000);
+    </script>
+
+</body>
+</html>
