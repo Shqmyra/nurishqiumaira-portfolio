@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Gallery | Nurishqi Umaira</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dark-page">
+
+    <!-- HEADER -->
+    <header>
+    <nav class="navbar">
+
+        <h2 class="logo">IQI.</h2>
+
+        <div class="header-clock">
+            <span id="header-day">DAY</span>
+            <span class="clock-divider">|</span>
+            <span id="header-date">DATE</span>
+            <span class="clock-divider">|</span>
+            <span id="header-time">TIME</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="biodata.html">BIODATA</a></li>
+            <li><a href="experience.html">EXPERIENCE</a></li>
+            <li><a href="education.html">EDUCATION</a></li>
+            <li><a href="family.html">FAMILY</a></li>
+            <li><a href="gallery.html" class="active">GALLERY</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+
+    </nav>
+    </header>
+
+    <!-- GALLERY MAIN -->
+    <main class="page-content">
+
+        <div class="page-title">
+            <p>CAPTURED MOMENTS</p>
+            <h1>My Gallery</h1>
+            <span>Little memories I want to keep.</span>
+        </div>
+
+
+        <div class="gallery-grid">
+
+            <div class="polaroid">
+                <img src="image/gallery1.jpg" alt="Cafe Hunting">
+                <p>Cafe Hunting</p>
+            </div>
+
+            <div class="polaroid">
+                <img src="image/gallery2.jpg" alt="Travel">
+                <p>Travel</p>
+            </div>
+
+            <div class="polaroid">
+                <img src="image/gallery3.jpg" alt="Friends">
+                <p>Friends</p>
+            </div>
+
+            <div class="polaroid">
+                <img src="image/gallery4.jpg" alt="Campus Life">
+                <p>Campus Life</p>
+            </div>
+
+            <div class="polaroid">
+                <img src="image/gallery5.jpg" alt="Events">
+                <p>Events</p>
+            </div>
+
+            <div class="polaroid">
+                <img src="image/gallery6.jpg" alt="Favourite Moment">
+                <p>Favourite Moment</p>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Nurishqi Umaira. All Rights Reserved.</p>
+    </footer>
+
+
+    <!-- HEADER CLOCK -->
+    <script>
+        function updateClock() {
+
+            const now = new Date();
+
+            document.getElementById("header-day").textContent =
+                now.toLocaleDateString("en-MY", {
+                    weekday: "long"
+                }).toUpperCase();
+
+            document.getElementById("header-date").textContent =
+                now.toLocaleDateString("en-MY", {
+                    day: "2-digit",
+                    month: "short",
+                    year: "numeric"
+                });
+
+            document.getElementById("header-time").textContent =
+                now.toLocaleTimeString("en-MY");
+
+        }
+
+        updateClock();
+        setInterval(updateClock, 1000);
+    </script>
+
+</body>
+</html>

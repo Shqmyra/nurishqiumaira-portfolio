@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Me | Nurishqi Umaira</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="light-page">
+
+    <!-- HEADER -->
+    <header>
+    <nav class="navbar">
+
+        <h2 class="logo">IQI.</h2>
+
+        <div class="header-clock">
+            <span id="header-day">DAY</span>
+            <span class="clock-divider">|</span>
+            <span id="header-date">DATE</span>
+            <span class="clock-divider">|</span>
+            <span id="header-time">TIME</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="biodata.html">BIODATA</a></li>
+            <li><a href="experience.html">EXPERIENCE</a></li>
+            <li><a href="education.html">EDUCATION</a></li>
+            <li><a href="family.html">FAMILY</a></li>
+            <li><a href="gallery.html">GALLERY</a></li>
+            <li><a href="contact.html" class="active">CONTACT</a></li>
+        </ul>
+
+    </nav>
+    </header>
+
+    <!-- CONTACT MAIN -->
+    <main class="page-content">
+
+        <div class="page-title">
+            <p>LET'S CONNECT</p>
+            <h1>Contact Me</h1>
+            <span>Feel free to reach out.</span>
+        </div>
+
+
+        <div class="contact-layout">
+
+            <!-- CONTACT DETAILS -->
+            <div class="contact-info">
+
+                <div class="contact-item">
+                    <span>EMAIL</span>
+                    <a href="mailto:youremail@gmail.com">youremail@gmail.com</a>
+                </div>
+
+                <div class="contact-item">
+                    <span>PHONE</span>
+                    <a href="tel:+60123456789">+60 12-345 6789</a>
+                </div>
+
+                <div class="contact-item">
+                    <span>INSTAGRAM</span>
+                    <a href="https://instagram.com/yourusername" target="_blank">@yourusername</a>
+                </div>
+
+                <div class="contact-item">
+                    <span>LOCATION</span>
+                    <p>City, State, Malaysia</p>
+                </div>
+
+            </div>
+
+
+            <!-- CONTACT FORM -->
+            <form class="contact-form"
+                  action="mailto:youremail@gmail.com"
+                  method="post"
+                  enctype="text/plain">
+
+                <h3>Send Me a Message</h3>
+
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <button type="submit" class="btn-dark">SEND MESSAGE</button>
+
+            </form>
+
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Nurishqi Umaira. All Rights Reserved.</p>
+    </footer>
+
+
+    <!-- HEADER CLOCK -->
+    <script>
+        function updateClock() {
+
+            const now = new Date();
+
+            document.getElementById("header-day").textContent =
+                now.toLocaleDateString("en-MY", {
+                    weekday: "long"
+                }).toUpperCase();
+
+            document.getElementById("header-date").textContent =
+                now.toLocaleDateString("en-MY", {
+                    day: "2-digit",
+                    month: "short",
+                    year: "numeric"
+                });
+
+            document.getElementById("header-time").textContent =
+                now.toLocaleTimeString("en-MY");
+
+        }
+
+        updateClock();
+        setInterval(updateClock, 1000);
+    </script>
+
+</body>
+</html>
