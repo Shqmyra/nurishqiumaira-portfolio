@@ -3439,3 +3439,30 @@ pre.address {
     aspect-ratio: 16 / 9;
     object-fit: contain;
 }
+
+/* TABLES - ROUNDED CORNERS */
+
+.info-table {
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.table-wrap {
+    border-radius: 16px;
+}
+
+.info-table thead th:first-child {
+    border-top-left-radius: 16px;
+}
+
+.info-table thead th:last-child {
+    border-top-right-radius: 16px;
+}
+
+.info-table tfoot td {
+    border-bottom: none;
+    border-bottom-left-radius: 16px;
+    border-bottom-right-radius: 16px;
+}
