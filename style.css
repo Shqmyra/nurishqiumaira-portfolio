@@ -3468,30 +3468,6 @@ pre.address {
 }
 
 /* =================================
-   TITLE FONT (big titles only)
-   elegant high-contrast serif
-================================= */
-
-h1,
-h2,
-.dict-word,
-.map-root-name,
-.sitemap-title h1 {
-    font-family: "Playfair Display", "Bodoni 72", Didot, Georgia, serif;
-    font-weight: 500;
-    letter-spacing: 0.5px;
-}
-
-.logo {
-    font-family: "Playfair Display", Didot, Georgia, serif;
-    font-weight: 600;
-}
-
-.dict-word {
-    font-weight: 700;
-}
-
-/* =================================
    GALLERY - SECTIONS
    (family, friends, classmates, programs)
 ================================= */
@@ -3537,7 +3513,7 @@ h2,
 }
 
 .gal-num {
-    font-family: "Playfair Display", Georgia, serif;
+    font-family: Georgia, "Times New Roman", serif;
     font-size: 46px;
     font-style: italic;
     color: #E8C9B0;

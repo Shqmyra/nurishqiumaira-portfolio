@@ -31,14 +31,6 @@
     }
 
 
-    /* title font (Playfair Display) */
-    if (!document.querySelector('link[href*="Playfair+Display"]')) {
-        const font = document.createElement("link");
-        font.rel = "stylesheet";
-        font.href = "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap";
-        document.head.appendChild(font);
-    }
-
     /* site map styles (for the SITE MAP button) */
     if (!document.querySelector('link[href="sitemap.css"]')) {
         const css = document.createElement("link");
