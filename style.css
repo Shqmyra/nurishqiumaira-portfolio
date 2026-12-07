@@ -3466,3 +3466,27 @@ pre.address {
     border-bottom-left-radius: 16px;
     border-bottom-right-radius: 16px;
 }
+
+/* =================================
+   TITLE FONT (big titles only)
+   elegant high-contrast serif
+================================= */
+
+h1,
+h2,
+.dict-word,
+.map-root-name,
+.sitemap-title h1 {
+    font-family: "Playfair Display", "Bodoni 72", Didot, Georgia, serif;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+.logo {
+    font-family: "Playfair Display", Didot, Georgia, serif;
+    font-weight: 600;
+}
+
+.dict-word {
+    font-weight: 700;
+}
