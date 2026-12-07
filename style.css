@@ -3561,24 +3561,33 @@ h2,
     opacity: 0.8;
 }
 
-/* 1 big photo + 4 small photos */
+/* 2 photos per row, centred if odd */
 .gal-grid {
-    display: grid;
-    grid-template-columns: 2fr 1fr 1fr;
-    grid-template-rows: 200px 200px;
-    gap: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
 }
 
 .gal-photo {
     display: block;
+    flex: 0 0 calc(50% - 8px);
     overflow: hidden;
     border-radius: 10px;
     background: #2A1018;
     cursor: zoom-in;
 }
 
-.gal-photo:first-child {
-    grid-row: span 2;
+/* family & friends: landscape */
+.gal-family .gal-photo,
+.gal-friends .gal-photo {
+    aspect-ratio: 3 / 2;
+}
+
+/* classmates & programs: horizontal 4:3 */
+.gal-classmates .gal-photo,
+.gal-programs .gal-photo {
+    aspect-ratio: 4 / 3;
 }
 
 .gal-photo img {
@@ -3598,14 +3607,8 @@ h2,
 }
 
 @media (max-width: 768px) {
-    .gal-grid {
-        grid-template-columns: 1fr 1fr;
-        grid-template-rows: 220px 150px 150px;
-    }
-
-    .gal-photo:first-child {
-        grid-column: span 2;
-        grid-row: auto;
+    .gal-photo {
+        flex: 0 0 100%;
     }
 
     .gal-head h2 {
