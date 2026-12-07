@@ -107,9 +107,11 @@
             </h3>
 
             <p class="about-description">
-                I am a Diploma in Information Management
-                student who enjoys learning new things,
-                exploring creativity and developing new skills.  I believe that every experience is an
+                I am a <b>Diploma in Information Management</b>
+                student at <abbr title="Universiti Teknologi MARA">UiTM</abbr>
+                who enjoys <i>learning new things</i>,
+                <u>exploring creativity</u> and developing new skills.
+                I believe that every experience is an
                 opportunity to gain knowledge, improve myself
                 and grow into a better person.
             </p>
@@ -138,6 +140,30 @@
     </div>
 
 </section>
+
+    <!-- EXPLORE (IMAGE MAP) -->
+    <section id="explore" class="explore">
+
+        <p class="about-label">EXPLORE MY PORTFOLIO</p>
+        <h2>Where would you like to go?</h2>
+        <p class="explore-hint">Click on any box in the picture below.</p>
+
+        <img src="image/navmap.png"
+             alt="Portfolio navigation: Biodata, Experience, Education, Family, Gallery and Contact"
+             usemap="#portfolio-map"
+             class="explore-map">
+
+        <map name="portfolio-map">
+            <area shape="rect" coords="30,30,330,220"   href="biodata.html"    alt="Biodata">
+            <area shape="rect" coords="350,30,650,220"  href="experience.html" alt="Experience">
+            <area shape="rect" coords="670,30,970,220"  href="education.html"  alt="Education">
+            <area shape="rect" coords="30,240,330,430"  href="family.html"     alt="Family">
+            <area shape="rect" coords="350,240,650,430" href="gallery.html"    alt="Gallery">
+            <area shape="rect" coords="670,240,970,430" href="contact.html"    alt="Contact">
+        </map>
+
+    </section>
+
     <!-- FOOTER -->
     <footer>
 
@@ -182,6 +208,9 @@ setInterval(updateHeaderClock, 1000);
 </script>
     <!-- FLOATING MUSIC BUTTON -->
     <script src="music.js"></script>
+
+    <!-- SEARCH, TEXT SIZE, DATES, NOTIFICATIONS -->
+    <script src="site.js"></script>
 
 </body>
 </html>
