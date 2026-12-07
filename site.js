@@ -16,7 +16,8 @@
         { url: "education.html",  name: "Education" },
         { url: "family.html",     name: "Family" },
         { url: "gallery.html",    name: "Gallery" },
-        { url: "contact.html",    name: "Contact" }
+        { url: "contact.html",    name: "Contact" },
+        { url: "sitemap.html",    name: "Site Map" }
     ];
 
     const CREATED = "5 December 2026";
@@ -27,6 +28,15 @@
 
     function load(key) {
         try { return localStorage.getItem(key); } catch (e) { return null; }
+    }
+
+
+    /* site map styles (for the SITE MAP button) */
+    if (!document.querySelector('link[href="sitemap.css"]')) {
+        const css = document.createElement("link");
+        css.rel = "stylesheet";
+        css.href = "sitemap.css";
+        document.head.appendChild(css);
     }
 
 
@@ -41,6 +51,7 @@
             '<button type="button" data-size="reset" aria-label="Normal text size">A</button>' +
             '<button type="button" data-size="up" aria-label="Make text bigger">A+</button>' +
         '</div>' +
+        '<a href="sitemap.html" class="sitemap-link">&#9783; SITE MAP</a>' +
         '<form class="site-search" role="search">' +
             '<label for="site-search-input" class="visually-hidden">Search this website</label>' +
             '<input id="site-search-input" type="search" placeholder="Search this website..." autocomplete="off">' +

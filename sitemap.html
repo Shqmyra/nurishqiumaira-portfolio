@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Site Map | Nurishqi Umaira</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="sitemap.css">
+</head>
+
+<body class="sitemap-page">
+
+    <!-- HEADER -->
+    <header>
+    <nav class="navbar">
+
+        <h2 class="logo">IQI.</h2>
+
+        <div class="header-clock">
+            <span id="header-day">DAY</span>
+            <span class="clock-divider">|</span>
+            <span id="header-date">DATE</span>
+            <span class="clock-divider">|</span>
+            <span id="header-time">TIME</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="biodata.html">BIODATA</a></li>
+            <li><a href="experience.html">EXPERIENCE</a></li>
+            <li><a href="education.html">EDUCATION</a></li>
+            <li><a href="family.html">FAMILY</a></li>
+            <li><a href="gallery.html">GALLERY</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+
+    </nav>
+    </header>
+
+    <!-- SITE MAP MAIN -->
+    <main class="sitemap-wrap">
+
+        <div class="sitemap-title">
+            <p>FIND YOUR WAY AROUND</p>
+            <h1>Site <em>Map</em></h1>
+            <span>Every page of this website, in one place.</span>
+        </div>
+
+        <!-- TREE -->
+        <div class="map-tree">
+
+            <a href="index.html" class="map-root">
+                <span class="map-root-label">START HERE</span>
+                <span class="map-root-name">Home</span>
+                <span class="map-root-sub">Welcome &middot; About Me &middot; Explore</span>
+            </a>
+
+            <ul class="map-branches">
+
+                <li class="map-branch">
+                    <a href="biodata.html" class="map-node">
+                        <span class="map-num">01</span>
+                        <span class="map-name">Biodata</span>
+                        <span class="map-tag">who I am</span>
+                    </a>
+                    <ul class="map-leaves">
+                        <li><a href="biodata.html">Personal Profile</a></li>
+                        <li><a href="biodata.html">My Hobbies</a></li>
+                        <li><a href="biodata.html">Music I Love</a></li>
+                        <li><a href="biodata.html">Special Quote</a></li>
+                    </ul>
+                </li>
+
+                <li class="map-branch">
+                    <a href="experience.html" class="map-node">
+                        <span class="map-num">02</span>
+                        <span class="map-name">Experience</span>
+                        <span class="map-tag">where I worked</span>
+                    </a>
+                    <ul class="map-leaves">
+                        <li><a href="experience.html">Work Timeline</a></li>
+                        <li><a href="experience.html">Work Summary Table</a></li>
+                        <li><a href="experience.html">Internship Tasks</a></li>
+                        <li><a href="experience.html">Skills I Gained</a></li>
+                    </ul>
+                </li>
+
+                <li class="map-branch">
+                    <a href="education.html" class="map-node">
+                        <span class="map-num">03</span>
+                        <span class="map-name">Education</span>
+                        <span class="map-tag">what I learned</span>
+                    </a>
+                    <ul class="map-leaves">
+                        <li><a href="education.html">Schools &amp; University</a></li>
+                        <li><a href="education.html">Academic Summary Table</a></li>
+                        <li><a href="education.html">Learning Journey</a></li>
+                        <li><a href="education.html">Memories &amp; Achievements</a></li>
+                    </ul>
+                </li>
+
+                <li class="map-branch">
+                    <a href="family.html" class="map-node">
+                        <span class="map-num">04</span>
+                        <span class="map-name">Family</span>
+                        <span class="map-tag">who I love</span>
+                    </a>
+                    <ul class="map-leaves">
+                        <li><a href="family.html">Family Photo</a></li>
+                        <li><a href="family.html">Family Members</a></li>
+                    </ul>
+                </li>
+
+                <li class="map-branch">
+                    <a href="gallery.html" class="map-node">
+                        <span class="map-num">05</span>
+                        <span class="map-name">Gallery</span>
+                        <span class="map-tag">my moments</span>
+                    </a>
+                    <ul class="map-leaves">
+                        <li><a href="gallery.html">Photo Collage</a></li>
+                        <li><a href="gallery.html">My Video</a></li>
+                    </ul>
+                </li>
+
+                <li class="map-branch">
+                    <a href="contact.html" class="map-node">
+                        <span class="map-num">06</span>
+                        <span class="map-name">Contact</span>
+                        <span class="map-tag">say hello</span>
+                    </a>
+                    <ul class="map-leaves">
+                        <li><a href="contact.html">Contact Details</a></li>
+                        <li><a href="contact.html">Message Form</a></li>
+                    </ul>
+                </li>
+
+            </ul>
+
+        </div>
+
+        <p class="sitemap-note">
+            7 pages &middot; 1 site map &middot; tip: use the search box at the top to find anything quickly.
+        </p>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Nurishqi Umaira. All Rights Reserved.</p>
+    </footer>
+
+
+    <!-- HEADER CLOCK -->
+    <script>
+        function updateClock() {
+
+            const now = new Date();
+
+            document.getElementById("header-day").textContent =
+                now.toLocaleDateString("en-MY", {
+                    weekday: "long"
+                }).toUpperCase();
+
+            document.getElementById("header-date").textContent =
+                now.toLocaleDateString("en-MY", {
+                    day: "2-digit",
+                    month: "short",
+                    year: "numeric"
+                });
+
+            document.getElementById("header-time").textContent =
+                now.toLocaleTimeString("en-MY");
+
+        }
+
+        updateClock();
+        setInterval(updateClock, 1000);
+    </script>
+
+    <!-- FLOATING MUSIC BUTTON -->
+    <script src="music.js"></script>
+
+    <!-- SEARCH, TEXT SIZE, DATES, NOTIFICATIONS -->
+    <script src="site.js"></script>
+
+</body>
+</html>
